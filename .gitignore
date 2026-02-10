@@ -1,0 +1,53 @@
+############################################
+# .NET / ASP.NET Core
+############################################
+
+# Build results
+bin/
+obj/
+
+# Visual Studio
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# Rider / JetBrains
+.idea/
+
+# NuGet
+.nuget/
+packages/
+*.nupkg
+*.snupkg
+
+# ASP.NET Core
+**/wwwroot/lib/
+appsettings.*.json.user
+secrets.json
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Test results
+TestResults/
+coverage*/
+*.coverage
+*.coveragexml
+
+# Publish / artifacts
+publish/
+artifacts/
+
+# EF / local dev DBs (اختياري)
+*.mdf
+*.ldf
+*.sqlite
+*.db
